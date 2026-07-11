@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+*.log
+
+# Build output
+dist/
+build/
+
+# VS Code
+.vscode/
+
+# Coverage
+coverage/
