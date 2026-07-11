@@ -1,0 +1,18 @@
+{
+  "name": "interviewos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The Operating System for Coding Interview Preparation.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.10.0",
+      "onFail": "download"
+    }
+  }
+}
